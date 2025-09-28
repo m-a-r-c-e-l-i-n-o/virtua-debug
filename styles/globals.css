@@ -16,6 +16,13 @@ body {
   overflow-x: hidden;
 }
 
+html,
+body,
+#__next {
+  height: 100%;
+  width: 100%
+}
+
 body {
   color: var(--foreground);
   background: var(--background);
